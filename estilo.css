@@ -1,0 +1,48 @@
+body {
+  background-color: rgb(246, 226, 229);
+  font-family: 'Times New Roman', Times, serif, sans-serif;
+  text-align: center;
+}
+
+.justificado {
+  text-align: justify;
+  margin: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.contenedor-productos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.imagen-producto {
+  width: 250px;        
+  height: 300px;        
+  border-radius: 8px;
+}
+
+.corazon {
+  position: fixed;
+  top: -20px;
+  font-size: 14px;
+  color: #b10909;
+  animation: caer 5s linear forwards;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+@keyframes caer {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
